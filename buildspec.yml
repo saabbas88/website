@@ -4,7 +4,7 @@ env:
   variables:
     AWS_ACCOUNT_ID: "064188274344"
     REPOSITORY_NAME: "website"
-    CONTAINER_NAME: "website-task-deff"
+    CONTAINER_NAME: "website"
     CLUSTER_NAME: "websiteclu"
     AWS_DEFAULT_REGION: "ap-south-1"
     IMAGE_TAG: "latest" 
